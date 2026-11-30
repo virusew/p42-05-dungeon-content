@@ -7,8 +7,8 @@
 | | ФИО | GitHub |
 |---|---|---|
 | Номер команды | | |
-| Студент 1 | | |
-| Студент 2 | | |
+| Студент 1 |Искаков Артём |virusew |
+| Студент 2 |Шакиров Мухаммедали | |
 
 ## Условие
 
@@ -148,9 +148,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Тролль | | |
-| 2. Большое зелье | | |
-| 3. Счётчик убитых монстров | | |
+| 1. Тролль | Catalog.cs, Levels.cs | Catalog.cs: метод Troll (18 HP, атака 5, броня 1, награда 12, символ T). Levels.cs: в CreateMonsters добавлен Catalog.Troll(4, 5) |
+| 2. Большое зелье | Catalog.cs, Levels.cs | Catalog.cs: метод BigPotion (сила 15, цена 9). Levels.cs: в CreateGoods добавлен Catalog.BigPotion() третьим товаром |
+| 3. Счётчик убитых монстров | Player.cs, Combat.cs, Renderer.cs | Player.cs: свойство Kills и метод AddKill. Combat.cs: в PlayerAttacks при убийстве вызывается player.AddKill(). Renderer.cs: в Status добавлено « | Убито
 
 ## Как выполнить
 
