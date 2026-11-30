@@ -15,6 +15,7 @@ public static class Combat
 
     // Игрок бьёт монстра. Возвращает сообщение для игрока.
     // Золото за монстра выдаётся один раз — когда монстр убит.
+    // Убитый монстр засчитывается в счётчик убитых.
     public static string PlayerAttacks(Player player, Monster monster)
     {
         int damage = Damage(player.Attack, monster.Armor);
@@ -23,6 +24,7 @@ public static class Combat
         if (!monster.IsAlive)
         {
             player.AddGold(monster.Reward);
+            player.AddKill();
             return "Вы убили: " + monster.Name + ". Награда: " + monster.Reward + " зол.";
         }
 
